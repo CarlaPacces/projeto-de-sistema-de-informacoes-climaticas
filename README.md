@@ -25,6 +25,10 @@ O usuário digita o nome da cidade e o programa retorna informações atualizada
 - Biblioteca org.json (leitura de JSON)
 - WeatherAPI (fonte dos dados climáticos)
 
+# 🎯 Objetivo do projeto
+
+Projeto desenvolvido para fins de estudo, uma oportunidade de colocar em prática meus conhecimentos e demonstrar minha evolução na área de tecnologia.
+
 ## 🚀 Como executar
 
 https://github.com/CarlaPacces/projeto-de-sistema-de-informacoes-climaticas.git
