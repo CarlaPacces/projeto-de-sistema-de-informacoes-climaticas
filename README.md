@@ -1,35 +1,35 @@
 # 🌤️ Sistema de Informações Climáticas em Tempo Real
 
-Projeto em **Java** que consulta dados climáticos em tempo real de qualquer cidade do mundo usando a API [WeatherAPI](https://www.weatherapi.com/).
+A Java project that retrieves real-time weather data for any city in the world using the WeatherAPI.
 
-O usuário digita o nome da cidade e o programa retorna informações atualizadas como temperatura, sensação térmica, umidade, velocidade do vento e mais.
+The user enters a city name, and the program returns updated information such as temperature, feels-like temperature, humidity, wind speed, and more.
 
 ## ✨ Funcionalidades
 
-- Consulta de clima em tempo real por nome da cidade
-- Exibição de:
-  - Temperatura atual (°C)
-  - Sensação térmica
-  - Condição do tempo
-  - Umidade
-  - Velocidade do vento
-  - Pressão atmosférica
-  - Data e hora da última atualização
-- Tratamento de cidade não encontrada
-- Uso de requisições HTTP e manipulação de JSON
+- Real-time weather search by city name
+- Displays:
+  - Current temperature (°C)
+  - Feels-like temperature
+  - Weather condition
+  - Humidity
+  - Wind speed
+  - Atmospheric pressure
+  - Last update date and time
+- Handling of cities not found
+- HTTP requests and JSON data processing
 
-## 🛠️ Tecnologias utilizadas
+## 🛠️ Technologies Used
 
 - Java
-- Java HttpClient (requisições HTTP)
-- Biblioteca org.json (leitura de JSON)
-- WeatherAPI (fonte dos dados climáticos)
+- Java HttpClient (HTTP requests)
+- org.json library (JSON parsing)
+- WeatherAPI (weather data source)
 
-# 🎯 Objetivo do projeto
+# 🎯 Project Objective
 
-Projeto desenvolvido para fins de estudo, uma oportunidade de colocar em prática meus conhecimentos e demonstrar minha evolução na área de tecnologia.
+This project was developed for learning purposes, providing an opportunity to put my knowledge into practice and demonstrate my progress in the technology field.
 
-## 🚀 Como executar
+## 🚀 How to Run the Project
 
 https://github.com/CarlaPacces/projeto-de-sistema-de-informacoes-climaticas.git
 
