@@ -1,10 +1,10 @@
-# 🌤️ Sistema de Informações Climáticas em Tempo Real
+# 🌤️ Real-Time Weather Information System
 
 A Java project that retrieves real-time weather data for any city in the world using the WeatherAPI.
 
 The user enters a city name, and the program returns updated information such as temperature, feels-like temperature, humidity, wind speed, and more.
 
-## ✨ Funcionalidades
+## ✨ Features
 
 - Real-time weather search by city name
 - Displays:
