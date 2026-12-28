@@ -29,7 +29,6 @@ The user enters a city name, and the program returns updated information such as
 
 This project was developed for learning purposes, providing an opportunity to put my knowledge into practice and demonstrate my progress in the technology field.
 
-## 🚀 How to Run the Project
 
-https://github.com/CarlaPacces/projeto-de-sistema-de-informacoes-climaticas.git
+
 
